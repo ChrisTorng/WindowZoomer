@@ -1,5 +1,9 @@
 # WindowZoomer
 
+![Project preview](docs/project-preview.webp)
+
+Documentation preview of the published controls and behavior; live window capture requires an active Windows desktop.
+
 A small, fast Windows utility that magnifies the window you were using before WindowZoomer came to the foreground, then automatically follows whichever non-WindowZoomer window becomes foreground later.
 
 ## Behavior
